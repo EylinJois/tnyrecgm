@@ -41,23 +41,20 @@ class QuestionController extends Controller
 
     public function searchSuggestions(Request $request)
     {
-       $search = $request->get('search');
+        $search = $request->get('search');
 
-    $questions = Question::where('judul', 'like', "%{$search}%")
-        ->select('id', 'judul')
-        ->limit(5)
-        ->get();
+        $questions = Question::where('judul', 'like', "%{$search}%")
+            ->select('id', 'judul')
+            ->limit(5)
+            ->get();
 
-    return response()->json($questions);
+        return response()->json($questions);
     }
 
     /**
      * Show the form for creating a new resource.
      */
-    public function create()
-    {
-        
-    }
+    public function create() {}
 
     /**
      * Store a newly created resource in storage.
@@ -70,9 +67,10 @@ class QuestionController extends Controller
     /**
      * Display the specified resource.
      */
-    public function show(string $id)
+    public function show(Question $question)
     {
-        //
+        $category = Category::find($question->category_id);
+        return view('questions.show', compact('question', 'category'));
     }
 
     /**

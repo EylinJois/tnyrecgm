@@ -26,6 +26,14 @@
     font-size: 1.05rem;
 }
 
+.link {
+    color: #111827;
+    font-weight: 600;
+}
+.link:hover {
+    color: #eab308;
+}
+
 /* =========================
    QUESTIONS LIST
 ========================= */
@@ -231,6 +239,7 @@
     font-weight: 700;
     border-left: 5px solid #facc15;
     padding-left: 12px;
+    text-align: left;
 }
 
 /* =========================

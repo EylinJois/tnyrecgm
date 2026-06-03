@@ -10,6 +10,6 @@ Route::get('/', function () {
 
 
 Route::get('/pertanyaan', [QuestionController::class, 'index'])->name('questions.index');
-Route::get('/pertanyaan/{id}', [QuestionController::class, 'show'])->name('questions.show');
-Route::get('/pertanyaan/search-suggestions', [QuestionController::class, 'searchSuggestions'])
-    ->name('questions.suggestions');
+Route::get('/pertanyaan/{question}', [QuestionController::class, 'show'])->name('questions.show');
+// Route::get('/pertanyaan/search-suggestions', [QuestionController::class, 'searchSuggestions'])
+//     ->name('questions.suggestions');

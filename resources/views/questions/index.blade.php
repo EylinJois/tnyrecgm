@@ -15,11 +15,9 @@
     <section class="questions-page">
         <div class="container">
 
-            <!-- <div class="badge">
-                <a href="https://docs.google.com/forms/d/e/1FAIpQLScuT-4mZVzwB8WclrX7lII9D-4zxnNMA5xSCUlDFvTiYSD8zg/viewform" class="btn-ask">
-                    Ajukan Pertanyaan
-                </a>
-            </div> -->
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLScuT-4mZVzwB8WclrX7lII9D-4zxnNMA5xSCUlDFvTiYSD8zg/viewform" class="link">
+                Klik untuk bertanya
+            </a>
 
 
             <h1 class="page-title">
@@ -43,7 +41,6 @@
                     </button>
                 </form>
 
-                <div id="searchSuggestions" class="search-suggestions"></div>
             </div>
 
             {{-- Categories --}}
